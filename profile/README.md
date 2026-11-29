@@ -54,3 +54,8 @@ Service Ride
 ## Credits
 Service Ride Development Team
 Telkom University Surabaya
+
+## AI yang Digunakan
+
+- **Chatbot:** Qwen AI Flash.
+- **Klasifikasi kendaraan yang akan diservis:** Computer Vision.
